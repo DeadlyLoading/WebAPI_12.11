@@ -1,0 +1,6 @@
+@PlayerAPI_12._11_HostAddress = http://localhost:5001
+
+GET {{PlayerAPI_12._11_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PlayerAPI_12.11.props" />
+</Project>
